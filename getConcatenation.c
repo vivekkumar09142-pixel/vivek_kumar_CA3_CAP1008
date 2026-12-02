@@ -1,5 +1,5 @@
 #include<stdio.h>
-
+#include<stdlib.h>
 int* getConcatenation(int* nums, int numsSize, int* returnSize) {
     *returnSize = numsSize * 2;
     int* result = (int*)malloc((*returnSize) * sizeof(int));
