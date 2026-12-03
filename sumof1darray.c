@@ -14,6 +14,18 @@ int *runningSum(int *nums, int numsSize, int *returnSize) {
     }
    return answer;
 }
+// int *runningSum(int *nums, int numsSize, int *returnSize) {
+//     int *answer = malloc(numsSize * sizeof(int));
+//      *returnSize = numsSize ;
+//       int sum = 0;
+    
+//     for(int i = 0 ; i < numsSize ; i++){
+//         sum += nums[i];
+//         answer[i] = sum;
+        
+//     }
+//    return answer;
+// }
 
 int main(){
     int nums[] = {1,2,3,4};
